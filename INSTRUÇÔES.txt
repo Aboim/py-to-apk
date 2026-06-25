@@ -1,0 +1,8 @@
+
+1º - Renomear o ficheiro de código para main.py e juntamente com o pyproject.toml 
+	colocá-lo em src e em C:\Users\jaboi\Desktop\PY_TO_APK.
+
+2º - Adaptar o pyproject.toml para instegrar as dependencias do projecto
+		Podes fazer um pip freeze > requirements.txt e dai retirar o que precisas
+
+3º - Executar flet build apk ou aab -vv
